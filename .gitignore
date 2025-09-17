@@ -1,0 +1,16 @@
+# Node/Backend
+backend/node_modules/
+backend/dist/
+backend/.env
+
+# Flutter/Mobile
+mobile/build/
+mobile/.dart_tool/
+mobile/.packages
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/android/app/release/
+
+# OS
+.DS_Store
+Thumbs.db
